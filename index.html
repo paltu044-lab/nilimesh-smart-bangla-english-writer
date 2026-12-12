@@ -1,93 +1,14 @@
-<!doctype html>
-<html lang="bn">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <meta name="theme-color" content="#38bdf8">
-  <meta name="description" content="NILIMESH SMART BANGLA AND ENGLISH WRITER">
-  <link rel="manifest" href="manifest.json">
-  <link rel="stylesheet" href="style.css">
-  <title>NILIMESH SMART BANGLA AND ENGLISH WRITER</title>
-</head>
-<body>
-<header class="topbar">
-  <div class="brandmark">✎</div>
-  <div class="brand">
-    <strong>NILIMESH SMART</strong>
-    <span>BANGLA AND ENGLISH WRITER</span>
-  </div>
-  <button id="installBtn" class="small-btn" hidden>Install</button>
-</header>
-
-<main>
-  <section class="welcome">
-    <div>
-      <p class="eyebrow">YOUR COMPLETE WRITING STUDIO</p>
-      <h1>আপনার লেখার নিজস্ব জায়গা</h1>
-      <p>বাংলা ও English—লিখুন নিজের মতো করে।</p>
-    </div>
-    <div class="welcome-icon">Aa</div>
-  </section>
-
-  <section class="document-bar">
-    <input id="docTitle" aria-label="Document title" value="নতুন ডকুমেন্ট" maxlength="100">
-    <span id="saveStatus">স্বয়ংক্রিয়ভাবে সংরক্ষিত হবে</span>
-  </section>
-
-  <section class="toolbar" aria-label="Formatting tools">
-    <div class="toolrow">
-      <select id="fontFamily" aria-label="Font family">
-        <option value="Noto Sans Bengali, sans-serif">Noto Sans Bengali</option>
-        <option value="SolaimanLipi, sans-serif">SolaimanLipi</option>
-        <option value="Kalpurush, sans-serif">Kalpurush</option>
-        <option value="Nikosh, sans-serif">Nikosh</option>
-        <option value="Arial, sans-serif">Arial</option>
-        <option value="Georgia, serif">Georgia</option>
-        <option value="Times New Roman, serif">Times New Roman</option>
-      </select>
-      <select id="fontSize" aria-label="Font size">
-        <option value="2">ছোট</option><option value="3" selected>সাধারণ</option>
-        <option value="4">বড়</option><option value="5">আরও বড়</option><option value="6">শিরোনাম</option>
-      </select>
-    </div>
-    <div class="toolrow buttons">
-      <button data-cmd="bold"><b>B</b></button>
-      <button data-cmd="italic"><i>I</i></button>
-      <button data-cmd="underline"><u>U</u></button>
-      <button data-cmd="justifyLeft" aria-label="বামে">☰</button>
-      <button data-cmd="justifyCenter" aria-label="মাঝে">≡</button>
-      <button data-cmd="justifyRight" aria-label="ডানে">☷</button>
-      <button data-cmd="insertUnorderedList">• তালিকা</button>
-      <button data-cmd="undo">↶</button>
-      <button data-cmd="redo">↷</button>
-    </div>
-    <div class="toolrow">
-      <label class="color-label">লেখার রং <input id="textColor" type="color" value="#172554"></label>
-      <label class="color-label">হাইলাইট <input id="highlightColor" type="color" value="#fff1a8"></label>
-      <label class="upload-label">নিজস্ব ফন্ট <input id="fontUpload" type="file" accept=".ttf,.otf,.woff,.woff2"></label>
-    </div>
-    <div class="toolrow buttons">
-      <button id="tableBtn">▦ টেবিল</button>
-      <button id="micBtn" class="mic">🎙 ভয়েস টাইপিং</button>
-      <button id="stopMicBtn" disabled>থামান</button>
-      <button id="printBtn">PDF / প্রিন্ট</button>
-      <button id="downloadBtn">HTML ডাউনলোড</button>
-    </div>
-  </section>
-
-  <div class="hint" id="voiceHint">ভয়েস টাইপিংয়ের জন্য মাইক্রোফোন অনুমতি দিন। Chrome-এ বাংলা ও English সমর্থন ব্রাউজারভেদে ভিন্ন হতে পারে।</div>
-
-  <section class="paper-wrap">
-    <article id="editor" contenteditable="true" spellcheck="true" aria-label="Document editor">
-      <h2>এখানে লেখা শুরু করুন</h2>
-      <p>আপনার লেখা এখানে টাইপ করুন অথবা ভয়েস টাইপিং ব্যবহার করুন।</p>
-    </article>
-  </section>
-  <footer>
-    <span id="wordCount">শব্দ: 0</span>
-    <span>Sky Blue Edition</span>
-  </footer>
-</main>
-<script src="app.js"></script>
-</body>
-</html>
+<!doctype html><html lang="bn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#38bdf8"><meta name="description" content="বাংলা ও ইংরেজি লেখার সহজ অ্যাপ"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Nilimesh Writer"><link rel="manifest" href="./manifest.json"><link rel="icon" href="./icons/icon-192.png"><link rel="apple-touch-icon" href="./icons/icon-192.png"><link rel="stylesheet" href="./style.css"><title>NILIMESH SMART BANGLA AND ENGLISH WRITER</title></head><body>
+<header><b>✎ NILIMESH SMART</b><span>BANGLA AND ENGLISH WRITER</span><button id="install" hidden>Install App</button></header><main><section class="hero"><small>YOUR COMPLETE WRITING STUDIO</small><h1>আপনার লেখার নিজস্ব জায়গা</h1>বাংলা ও English—লিখুন নিজের মতো করে।</section>
+<nav><select id="docs"></select><button id="new">＋ নতুন</button><button id="rename">নাম বদল</button><button id="delete">মুছুন</button></nav><input id="title" value="নতুন ডকুমেন্ট" aria-label="ডকুমেন্টের নাম">
+<section class="tools"><div><select id="font"><option>Noto Sans Bengali</option><option>SolaimanLipi</option><option>Kalpurush</option><option>Nikosh</option><option>SutonnyMJ</option><option>Arial</option><option>Georgia</option></select><select id="size"><option value="2">ছোট</option><option value="3" selected>সাধারণ</option><option value="4">বড়</option><option value="5">আরও বড়</option><option value="6">শিরোনাম</option><option value="7">বিশাল</option></select></div>
+<div><button data-c="bold"><b>B</b></button><button data-c="italic"><i>I</i></button><button data-c="underline"><u>U</u></button><button data-c="justifyLeft">বামে</button><button data-c="justifyCenter">মাঝে</button><button data-c="justifyRight">ডানে</button><button data-c="justifyFull">Justify</button><button data-c="insertOrderedList">১. ২. ৩.</button><button data-c="insertUnorderedList">• বুলেট</button><button id="subNumber">উপ-নম্বর</button><button data-c="undo">↶ Undo</button><button data-c="redo">↷ Redo</button></div>
+<div><label>লেখার রং <input id="color" type="color" value="#172554"></label><label>হাইলাইট <input id="hilite" type="color" value="#fff1a8"></label><label>নিজস্ব ফন্ট <input id="fontfile" type="file" accept=".ttf,.otf,.woff,.woff2"></label></div>
+<div><label>কলাম <select id="columns"><option value="1">১ কলাম</option><option value="2">২ কলাম</option><option value="3">৩ কলাম</option></select></label><select id="colgap"><option value="16">ফাঁক ১৬px</option><option value="24" selected>ফাঁক ২৪px</option><option value="32">ফাঁক ৩২px</option><option value="40">ফাঁক ৪০px</option></select><select id="spacing"><option value="1">লাইন 1.0</option><option value="1.15">লাইন 1.15</option><option value="1.5" selected>লাইন 1.5</option><option value="2">লাইন 2.0</option></select><select id="page"><option>A4</option><option>A5</option><option>Letter</option><option>Legal</option></select><select id="margin"><option value="15">মার্জিন ১৫ মিমি</option><option value="20" selected>মার্জিন ২০ মিমি</option><option value="25">মার্জিন ২৫ মিমি</option><option value="30">মার্জিন ৩০ মিমি</option></select></div>
+<div><label>Header <input id="headerText" placeholder="পৃষ্ঠার উপরের লেখা"></label><label>Footer <input id="footerText" placeholder="পৃষ্ঠার নিচের লেখা"></label></div>
+<div><button id="table">▦ টেবিল</button><button id="rowplus">＋ সারি</button><button id="colplus">＋ কলাম</button><button id="rowminus">− সারি</button><button id="colminus">− কলাম</button><label>ছবি/লোগো <input id="imageFile" type="file" accept="image/*"></label></div>
+<div><button id="mic">🎙 ভয়েস টাইপিং</button><button id="stop" disabled>থামান</button><select id="lang"><option value="bn-BD">বাংলা</option><option value="en-US">English</option></select><button id="pdf">PDF / প্রিন্ট</button><button id="docx">Word (DOCX)</button><button id="html">HTML ডাউনলোড</button></div>
+<div><button id="backup">ব্যাকআপ নিন</button><label>ব্যাকআপ ফেরত <input id="restore" type="file" accept=".json,application/json"></label><button id="bijoy">SutonnyMJ / Bijoy সহায়তা</button></div></section>
+<p id="msg">লেখা স্বয়ংক্রিয়ভাবে সংরক্ষিত হবে।</p><p class="warn">SutonnyMJ-এর জন্য বৈধ ফন্ট ফাইল প্রয়োজন। Unicode বাংলা সরাসরি Bijoy ANSI-তে রূপান্তরিত হয় না।</p>
+<div class="paper"><div class="pageHeader" id="pageHeader" contenteditable="true" data-placeholder="Header লিখুন"></div><article id="editor" contenteditable="true"><h2>এখানে লেখা শুরু করুন</h2><p>আপনার লেখা এখানে টাইপ করুন অথবা ভয়েস টাইপিং ব্যবহার করুন।</p></article><div class="pageFooter" id="pageFooter" contenteditable="true" data-placeholder="Footer লিখুন"></div></div><footer id="count">শব্দ: ০ | অক্ষর: ০</footer></main>
+<script src="https://cdn.jsdelivr.net/npm/docx@8.5.0/build/index.umd.js"></script><script src="./app.js"></script></body></html>
