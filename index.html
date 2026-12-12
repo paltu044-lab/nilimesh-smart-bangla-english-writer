@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#38bdf8">
+  <meta name="description" content="NILIMESH SMART BANGLA AND ENGLISH WRITER">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+  <title>NILIMESH SMART BANGLA AND ENGLISH WRITER</title>
+</head>
+<body>
+<header class="topbar">
+  <div class="brandmark">✎</div>
+  <div class="brand">
+    <strong>NILIMESH SMART</strong>
+    <span>BANGLA AND ENGLISH WRITER</span>
+  </div>
+  <button id="installBtn" class="small-btn" hidden>Install</button>
+</header>
+
+<main>
+  <section class="welcome">
+    <div>
+      <p class="eyebrow">YOUR COMPLETE WRITING STUDIO</p>
+      <h1>আপনার লেখার নিজস্ব জায়গা</h1>
+      <p>বাংলা ও English—লিখুন নিজের মতো করে।</p>
+    </div>
+    <div class="welcome-icon">Aa</div>
+  </section>
+
+  <section class="document-bar">
+    <input id="docTitle" aria-label="Document title" value="নতুন ডকুমেন্ট" maxlength="100">
+    <span id="saveStatus">স্বয়ংক্রিয়ভাবে সংরক্ষিত হবে</span>
+  </section>
+
+  <section class="toolbar" aria-label="Formatting tools">
+    <div class="toolrow">
+      <select id="fontFamily" aria-label="Font family">
+        <option value="Noto Sans Bengali, sans-serif">Noto Sans Bengali</option>
+        <option value="SolaimanLipi, sans-serif">SolaimanLipi</option>
+        <option value="Kalpurush, sans-serif">Kalpurush</option>
+        <option value="Nikosh, sans-serif">Nikosh</option>
+        <option value="Arial, sans-serif">Arial</option>
+        <option value="Georgia, serif">Georgia</option>
+        <option value="Times New Roman, serif">Times New Roman</option>
+      </select>
+      <select id="fontSize" aria-label="Font size">
+        <option value="2">ছোট</option><option value="3" selected>সাধারণ</option>
+        <option value="4">বড়</option><option value="5">আরও বড়</option><option value="6">শিরোনাম</option>
+      </select>
+    </div>
+    <div class="toolrow buttons">
+      <button data-cmd="bold"><b>B</b></button>
+      <button data-cmd="italic"><i>I</i></button>
+      <button data-cmd="underline"><u>U</u></button>
+      <button data-cmd="justifyLeft" aria-label="বামে">☰</button>
+      <button data-cmd="justifyCenter" aria-label="মাঝে">≡</button>
+      <button data-cmd="justifyRight" aria-label="ডানে">☷</button>
+      <button data-cmd="insertUnorderedList">• তালিকা</button>
+      <button data-cmd="undo">↶</button>
+      <button data-cmd="redo">↷</button>
+    </div>
+    <div class="toolrow">
+      <label class="color-label">লেখার রং <input id="textColor" type="color" value="#172554"></label>
+      <label class="color-label">হাইলাইট <input id="highlightColor" type="color" value="#fff1a8"></label>
+      <label class="upload-label">নিজস্ব ফন্ট <input id="fontUpload" type="file" accept=".ttf,.otf,.woff,.woff2"></label>
+    </div>
+    <div class="toolrow buttons">
+      <button id="tableBtn">▦ টেবিল</button>
+      <button id="micBtn" class="mic">🎙 ভয়েস টাইপিং</button>
+      <button id="stopMicBtn" disabled>থামান</button>
+      <button id="printBtn">PDF / প্রিন্ট</button>
+      <button id="downloadBtn">HTML ডাউনলোড</button>
+    </div>
+  </section>
+
+  <div class="hint" id="voiceHint">ভয়েস টাইপিংয়ের জন্য মাইক্রোফোন অনুমতি দিন। Chrome-এ বাংলা ও English সমর্থন ব্রাউজারভেদে ভিন্ন হতে পারে।</div>
+
+  <section class="paper-wrap">
+    <article id="editor" contenteditable="true" spellcheck="true" aria-label="Document editor">
+      <h2>এখানে লেখা শুরু করুন</h2>
+      <p>আপনার লেখা এখানে টাইপ করুন অথবা ভয়েস টাইপিং ব্যবহার করুন।</p>
+    </article>
+  </section>
+  <footer>
+    <span id="wordCount">শব্দ: 0</span>
+    <span>Sky Blue Edition</span>
+  </footer>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
